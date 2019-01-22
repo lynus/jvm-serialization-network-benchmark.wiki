@@ -1,4 +1,5 @@
 The numbers in column 2-6 is the times (ns) spent in each operation. 
+
 | serializer                            | create | serialize | deserialize | RDMA read | total  | size | deflate |
 |---------------------------------------|--------|-----------|-------------|-----------|--------|------|---------|
 | colfer                                | 73     | 386       | 641         | 94        | 1121   | 241  | 152     |
