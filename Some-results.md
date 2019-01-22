@@ -92,3 +92,5 @@ The numbers in column 2-6 is the times (ns) spent in each operation.
 | xml/JAXB                              | 87     | 6430      | 233595      | 163       | 240189 | 722  | 338     |
 
 ![break down of top 20 quick serializer](https://raw.githubusercontent.com/lynus/jvm-serialization-network-benchmark/master/wiki/gorgon6.png)
+
+Average dull rpc round trip delay is 10-15 us (on ConnectX-3 IB card) or 6-7 us (on ConnectX-4 IB card)
