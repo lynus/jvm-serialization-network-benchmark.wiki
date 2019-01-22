@@ -91,3 +91,4 @@ The numbers in column 2-6 is the times (ns) spent in each operation.
 | json/json-lib/databind                | 92     | 41902     | 85291       | 142       | 127336 | 488  | 273     |
 | xml/JAXB                              | 87     | 6430      | 233595      | 163       | 240189 | 722  | 338     |
 
+![break down of top 20 quick serializer](https://raw.githubusercontent.com/lynus/jvm-serialization-network-benchmark/master/wiki/gorgon6.png)
